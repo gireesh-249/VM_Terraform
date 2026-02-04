@@ -1,0 +1,16 @@
+# Example terraform.tfvars
+aws_region    = "us-east-1"
+instance_type = "t3.small" # recommended for npm install
+key_name      = "" # optional, leave empty to let Terraform generate the key
+project_name  = "strapi-ec2"
+
+# Optional app secrets for Strapi (set in production)
+app_keys            = ""
+api_token_salt      = ""
+admin_jwt_secret    = ""
+transfer_token_salt = ""
+jwt_secret          = ""
+
+default_tags = {
+  Owner = "your-name"
+}
